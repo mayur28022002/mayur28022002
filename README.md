@@ -5,8 +5,11 @@
 
 ## 💫 About Me
 🎓 B.Tech 
+
 💻 Passionate about building scalable web applications  
+
 🚀 Currently focusing on **Java, Spring Boot & Microservices**  
+
 📈 Improving problem-solving & system design skills  
 
 🔹 I love solving real-world problems using technology  
@@ -32,8 +35,6 @@
 ## 🚀 Projects
 🔹 **HMS (Spring Boot + JPA + JWT + React)**  
 🔹 **Student Management System (Spring Boot + JPA + JWT + React)**  
-
-👉 Add your project links here (VERY IMPORTANT for recruiters)
 
 ---
 
